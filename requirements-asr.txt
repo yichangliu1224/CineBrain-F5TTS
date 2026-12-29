@@ -1,0 +1,4 @@
+# Separate Whisper environment. Install ffmpeg and torch first.
+numpy==1.26.4
+openai-whisper==20240930
+jiwer==3.1.0

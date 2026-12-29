@@ -1,0 +1,2 @@
+exp_name: eeg02
+checkpoint_path: ${weights}/F5TTS_Base/model_1200000.pt
